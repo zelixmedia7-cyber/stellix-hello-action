@@ -1,0 +1,12 @@
+name: Hello Greeter
+description: Prints a greeting
+inputs:
+  who-to-greet:
+    description: Name to greet
+    required: true
+    default: World
+runs:
+  using: composite
+  steps:
+    - run: echo "Hello ${{ inputs.who-to-greet }}"
+      shell: bash
